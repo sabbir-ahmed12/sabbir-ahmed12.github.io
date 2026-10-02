@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Customizing Vim Editor to Use as an Alternative to IDE
-date: 2026-09-28 01:14:00-0400
+date: 2026-09-24 01:14:00-0400
 description: Learn about customizing vim editor
 tags: linux
 categories: tutorial
