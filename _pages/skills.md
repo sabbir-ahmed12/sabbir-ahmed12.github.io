@@ -19,10 +19,9 @@ nav_order: 3
 
 |                            |                                                                                                                    |
 | :------------------------: | :----------------------------------------------------------------------------------------------------------------- |
-| **Programming Languages**  | `Python`, `MATLAB`, `C/C++`, `Javascript`, `Java`                                                                  |
-| **Libraries & Frameworks** | `Scikit-learn`, `Librosa`, `Keras`, `TensorFlow`, `Matplotlib`, `OpenCV`, `Flask`, `React`, `Bootstrap`, `PyTorch` |
-|  **Tools & Technologies**  | `MS Office`, `Simulink`, `Packet Tracer`, `Multisim`, `Cadence`, `Ubuntu`                                          |
-|         **Misc.**          | `LaTeX`, `Git & GitHub`, `Arduino Programming (UNO)`                                                               |
+| **Programming Languages**  | `Python`, `MATLAB`, `C/C++`, `Javascript`, `Java`|
+| **Libraries & Frameworks** | `Scikit-learn`, `Librosa`, `Keras`, `TensorFlow`, `Matplotlib`, `OpenCV`, `Flask`, `React`, `Bootstrap`, `PyTorch`, `ITK` |
+|  **Tools & Technologies**  | `MS Office`, `Simulink`, `Packet Tracer`, `Multisim`, `Cadence`, `Ubuntu`, `SGE`, `LaTeX`, `Git & GitHub`, `uv`, `Pixi`, `CMake`, `Docker`|
 
 <br />
 
