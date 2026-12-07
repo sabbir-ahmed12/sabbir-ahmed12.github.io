@@ -17,6 +17,20 @@
 - title: Research Experience
   type: time_table
   contents:
+    - title: PhD Research
+      institution: University of Iowa, Iowa City, USA
+      year: 2024-2028
+      credential_link:
+      description:
+        - Development of Robust Reconstruction and Image Processing Strategies for High-Quality Pulmonary UTE MRI Across Field Strengths
+        - title: Objectives
+          contents:
+            - To develop and implement a robust dynamic motion compensated MR image reconstruction method for pulmonary MRI.
+            - To develop a robust method to suppress intensity non-uniformity in pulmonary MRI due to B1 receive field.
+            - To develop a dynamic digital lung phantom to generate ground truth image for evaluating motion compensated reconstruction methods and quantitative mapping approaches.
+        - title: Abstract
+          contents: [In-Progress]
+
     - title: Undergraduate Thesis
       institution: Chittagong University of Engineering and Technology, Chattogram, BD
       year: 2020-2022
