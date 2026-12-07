@@ -14,6 +14,9 @@ nav_order: 3
 - Medical Imaging and Machine Learning
 - Algorithm Development and Optimizations
 - Inverse Problems and MR Image Reconstruction
+- Quantitative Lung MRI 
+- B1 Receive Field Intensity Non-uniformity Correction and Image Processing
+- Digital Phantom Simulation and MRI Protocol Development
 
 <!-- #### **Research Interests:**
 
