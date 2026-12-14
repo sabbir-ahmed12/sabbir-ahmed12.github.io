@@ -302,6 +302,26 @@
 - title: Trainings and Workshops
   type: time_table
   contents:
+    - title: Xenon (Xe 129) Polarization on 9820 Hyperpolarizer (Polarean)
+      institution: University of Iowa
+      year: 2026
+      credential_link:
+      description:
+        - title: Learning Outcomes
+          contents:
+            - Learned how to properly operate 9820 Xenon Hyperpolarizer system.
+            - Learned to collect Xe and mixture of Nitrogen and Xe gas to conduct evaluation of lung ventilation and diffusion using MRI.
+
+    - title: Oscillometry Using Tremoflo C-100 (Thorasys)
+      institution: University of Iowa
+      year: 2026
+      credential_link:
+      description:
+        - title: Learning Outcomes
+          contents:
+            - Learned to perform oscillometry on lung patients.
+            - Learned how to interpret measured reactance from oscillometry and create report.
+
     - title: Fundamentals of Research Methodology
       institution: Scholarship School BD
       year: 2022
