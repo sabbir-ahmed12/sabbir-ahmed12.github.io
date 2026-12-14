@@ -1,16 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sabbir-ahmed12.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sabbir-ahmed12.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-14T05:20:59+00:00</updated><id>https://sabbir-ahmed12.github.io/feed.xml</id><title type="html">blank</title><subtitle>This is Sabbir Ahmed&apos;s personal website.
-</subtitle><entry><title type="html"></title><link href="https://sabbir-ahmed12.github.io/blog/2026/2026-12-13-building-makemore-part1/" rel="alternate" type="text/html" title="" /><published>2026-12-14T05:20:59+00:00</published><updated>2026-12-14T05:20:59+00:00</updated><id>https://sabbir-ahmed12.github.io/blog/2026/2026-12-13-building-makemore-part1</id><content type="html" xml:base="https://sabbir-ahmed12.github.io/blog/2026/2026-12-13-building-makemore-part1/"><![CDATA[<div
-  class="jupyter-notebook"
-  style="position: relative; width: 100%; margin: 0 auto;">
-  <div class="jupyter-notebook-iframe-container">
-    <iframe
-      src="/assets/jupyter/intro_to_language_modeling.ipynb.html"
-      style="position: absolute; top: 0; left: 0; border-style: none;"
-      width="100%"
-      height="100%"
-      onload="this.parentElement.style.paddingBottom = (this.contentWindow.document.documentElement.scrollHeight + 10) + 'px'"></iframe>
-  </div>
-</div>]]></content><author><name></name></author></entry><entry><title type="html"></title><link href="https://sabbir-ahmed12.github.io/blog/2026/2026-12-13-building-makemore-part2/" rel="alternate" type="text/html" title="" /><published>2026-12-14T05:20:59+00:00</published><updated>2026-12-14T05:20:59+00:00</updated><id>https://sabbir-ahmed12.github.io/blog/2026/2026-12-13-building-makemore-part2</id><content type="html" xml:base="https://sabbir-ahmed12.github.io/blog/2026/2026-12-13-building-makemore-part2/"><![CDATA[<div
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://sabbir-ahmed12.github.io/feed.xml" rel="self" type="application/atom+xml" /><link href="https://sabbir-ahmed12.github.io/" rel="alternate" type="text/html" hreflang="en" /><updated>2026-12-14T05:50:17+00:00</updated><id>https://sabbir-ahmed12.github.io/feed.xml</id><title type="html">blank</title><subtitle>This is Sabbir Ahmed&apos;s personal website.
+</subtitle><entry><title type="html">Building Makemore [Part 2 - MLP]</title><link href="https://sabbir-ahmed12.github.io/blog/2026/building-makemore-part2/" rel="alternate" type="text/html" title="Building Makemore [Part 2 - MLP]" /><published>2026-12-14T03:15:00+00:00</published><updated>2026-12-14T03:15:00+00:00</updated><id>https://sabbir-ahmed12.github.io/blog/2026/building-makemore-part2</id><content type="html" xml:base="https://sabbir-ahmed12.github.io/blog/2026/building-makemore-part2/"><![CDATA[<div
   class="jupyter-notebook"
   style="position: relative; width: 100%; margin: 0 auto;">
   <div class="jupyter-notebook-iframe-container">
@@ -21,7 +10,18 @@
       height="100%"
       onload="this.parentElement.style.paddingBottom = (this.contentWindow.document.documentElement.scrollHeight + 10) + 'px'"></iframe>
   </div>
-</div>]]></content><author><name></name></author></entry><entry><title type="html">Micrograd From Scratch</title><link href="https://sabbir-ahmed12.github.io/blog/2026/micrograd-from-scratch/" rel="alternate" type="text/html" title="Micrograd From Scratch" /><published>2026-12-06T22:40:00+00:00</published><updated>2026-12-06T22:40:00+00:00</updated><id>https://sabbir-ahmed12.github.io/blog/2026/micrograd-from-scratch</id><content type="html" xml:base="https://sabbir-ahmed12.github.io/blog/2026/micrograd-from-scratch/"><![CDATA[<div
+</div>]]></content><author><name></name></author><category term="tutorial" /><category term="ml" /><summary type="html"><![CDATA[Tutorial post on building makemore part-2 by Andrej Karpathy]]></summary></entry><entry><title type="html">The Spelled-out Intro to Language Modeling [Part 1 - Building Makemore]</title><link href="https://sabbir-ahmed12.github.io/blog/2026/building-makemore-part1/" rel="alternate" type="text/html" title="The Spelled-out Intro to Language Modeling [Part 1 - Building Makemore]" /><published>2026-12-14T03:09:00+00:00</published><updated>2026-12-14T03:09:00+00:00</updated><id>https://sabbir-ahmed12.github.io/blog/2026/building-makemore-part1</id><content type="html" xml:base="https://sabbir-ahmed12.github.io/blog/2026/building-makemore-part1/"><![CDATA[<div
+  class="jupyter-notebook"
+  style="position: relative; width: 100%; margin: 0 auto;">
+  <div class="jupyter-notebook-iframe-container">
+    <iframe
+      src="/assets/jupyter/intro_to_language_modeling.ipynb.html"
+      style="position: absolute; top: 0; left: 0; border-style: none;"
+      width="100%"
+      height="100%"
+      onload="this.parentElement.style.paddingBottom = (this.contentWindow.document.documentElement.scrollHeight + 10) + 'px'"></iframe>
+  </div>
+</div>]]></content><author><name></name></author><category term="tutorial" /><category term="ml" /><summary type="html"><![CDATA[Tutorial post on building makemore part-1 by Andrej Karpathy]]></summary></entry><entry><title type="html">Micrograd From Scratch</title><link href="https://sabbir-ahmed12.github.io/blog/2026/micrograd-from-scratch/" rel="alternate" type="text/html" title="Micrograd From Scratch" /><published>2026-12-06T22:40:00+00:00</published><updated>2026-12-06T22:40:00+00:00</updated><id>https://sabbir-ahmed12.github.io/blog/2026/micrograd-from-scratch</id><content type="html" xml:base="https://sabbir-ahmed12.github.io/blog/2026/micrograd-from-scratch/"><![CDATA[<div
   class="jupyter-notebook"
   style="position: relative; width: 100%; margin: 0 auto;">
   <div class="jupyter-notebook-iframe-container">
