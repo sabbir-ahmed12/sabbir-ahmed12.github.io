@@ -1,12 +1,12 @@
 ---
 layout: post
-title: The Spelled-out Intro to Language Modeling: [Part 1 - Building Makemore]
+title: The Spelled-out Intro to Language Modeling [Part 1 - Building Makemore]
 date: 2026-12-13 23:09:00-0400
 description: Tutorial post on building makemore part-1 by Andrej Karpathy
 tags: ml
 categories: tutorial
 giscus_comments: true
-related_posts: false
+related_posts: true
 ---
 
 {::nomarkdown}

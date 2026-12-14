@@ -1,12 +1,12 @@
 ---
 layout: post
-title: Building Makemore: [Part 2 - MLP]
+title: Building Makemore [Part 2 - MLP]
 date: 2026-12-13 23:15:00-0400
 description: Tutorial post on building makemore part-2 by Andrej Karpathy
 tags: ml
 categories: tutorial
 giscus_comments: true
-related_posts: false
+related_posts: true
 ---
 
 {::nomarkdown}
