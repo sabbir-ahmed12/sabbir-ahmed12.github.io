@@ -25,7 +25,7 @@ Besides, I like to explore new technologies, love to learn new things, and alway
 Apart from educational activities, I like to read blogs on programming, watch travel blogs, and work on exciting hobby projects. I also love traveling and exploring new places.
 
 
-<!-- <div class='alert alert-warning' role='alert'>
-<b>Open to Work:</b>
-Looking for a full-time job or a research assistant position in any one of the above mentioned fields.
-</div> -->
+<div class='alert alert-warning' role='alert'>
+<b>Open to Start Internship:</b>
+Actively seeking Summer 2027 internship opportunities in Medical Imaging, ML Engineering, and Software Engineering.
+</div>
