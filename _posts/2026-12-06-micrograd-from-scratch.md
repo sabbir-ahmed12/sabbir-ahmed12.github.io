@@ -3,7 +3,7 @@ layout: post
 title: Micrograd From Scratch
 date: 2026-12-06 18:40:00-0400
 description: Tutorial post on simple autograd engine used in ML.
-tags: misc
+tags: ml
 categories: tutorial
 giscus_comments: true
 related_posts: false
