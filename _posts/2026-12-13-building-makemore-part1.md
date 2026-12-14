@@ -6,7 +6,7 @@ description: Tutorial post on building makemore part-1 by Andrej Karpathy
 tags: ml
 categories: tutorial
 giscus_comments: true
-related_posts: true
+related_posts: false
 ---
 
 {::nomarkdown}
